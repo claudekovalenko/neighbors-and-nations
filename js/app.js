@@ -122,8 +122,12 @@ function revealOnScroll(root) {
   els.forEach((el) => observer.observe(el));
 }
 
+// Page addresses look like #/about. Other hashes (#kcnote-…, #kcadmin=… from the
+// Kovalenko Creatives review widget, #main from the skip link) are not pages.
+const isRouteHash = (h) => !h || h === '#' || h.startsWith('#/');
+
 async function route() {
-  const hash = location.hash.replace(/^#/, '') || '/';
+  const hash = isRouteHash(location.hash) ? (location.hash.replace(/^#/, '') || '/') : '/';
   const parts = hash.split('?')[0].split('/').filter(Boolean);
   const app = document.getElementById('app');
   const main = h('main', { class: 'site-main', id: 'main' });
@@ -181,5 +185,5 @@ sb.auth.onAuthStateChange((event, session) => {
     pending = setTimeout(boot, 0);
   }
 });
-window.addEventListener('hashchange', route);
+window.addEventListener('hashchange', () => { if (isRouteHash(location.hash)) route(); });
 window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeNav(); });
