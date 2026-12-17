@@ -170,6 +170,7 @@ const UI = {
 
   // Footer
   'Explore': 'Explora',
+  'Church directory': 'Directorio de la iglesia',
   'Connect': 'Conéctate',
   'Staff sign in': 'Acceso del personal',
 

@@ -12,6 +12,8 @@ export const SETTINGS = {
   youtube_url:         'https://www.youtube.com/@NeighborsAndNations',
   instagram_url:       'https://www.instagram.com/neighbors_and_nations/',
   facebook_url:        'https://www.facebook.com/neighborsandnationschristianchurch/',
+  // Members-only church directory (Instant Church Directory). Members sign in there; no member details are on this site.
+  directory_url:       'https://members.instantchurchdirectory.com/',
   text_to_give_number: '84321',
   phone:               '562.429.4340',
   contact_email:       'contact@neighborsandnations.org',

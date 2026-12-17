@@ -85,7 +85,8 @@ function footer() {
   ].filter(([url]) => url);
   const col = (title, links) => h('div', { class: 'footer-col' },
     h('h4', {}, title),
-    h('ul', {}, links.map(([href, label]) => h('li', {}, h('a', { href }, label)))));
+    h('ul', {}, links.filter(([href]) => href).map(([href, label]) =>
+      h('li', {}, h('a', { href, ...(/^https?:/.test(href) ? { target: '_blank', rel: 'noopener' } : {}) }, label)))));
 
   return h('footer', { class: 'site-footer' },
     h('div', { class: 'wrap' },
@@ -102,7 +103,7 @@ function footer() {
           s.phone ? h('p', {}, h('a', { href: `tel:${s.phone.replace(/\D/g, '')}` }, s.phone)) : null,
           s.contact_email ? h('p', {}, h('a', { href: `mailto:${s.contact_email}` }, s.contact_email)) : null),
         col('Explore', [['#/about', 'About us'], ['#/beliefs', 'Beliefs'], ['#/leadership', 'Leadership'], ['#/sundays', 'Sundays'], ['#/house-churches', 'House churches']]),
-        col('Connect', [['#/ministries', 'Ministries'], ['#/outreach', 'Outreach'], ['#/events', 'Events'], ['#/prayer', 'Prayer'], ['#/give', 'Give']])),
+        col('Connect', [['#/ministries', 'Ministries'], ['#/outreach', 'Outreach'], ['#/events', 'Events'], ['#/prayer', 'Prayer'], ['#/give', 'Give'], [s.directory_url, 'Church directory']])),
       h('div', { class: 'footer-bottom' },
         h('span', {}, `© ${new Date().getFullYear()} ${s.church_name || 'Neighbors & Nations Christian Church'}`),
         h('a', { href: '#/staff' }, 'Staff sign in'))));

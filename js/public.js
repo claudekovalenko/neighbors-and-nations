@@ -569,6 +569,7 @@ async function renderContact(main, { settings: s }) {
           tile('clock', 'Office hours', 'Monday–Wednesday'),
           h('div', { class: 'actions' },
             btn(s.church_center_url, 'Church Center', 'btn'),
+            btn(s.directory_url, 'Church directory', 'btn btn-outline', 'book'),
             btn(s.instagram_url, 'Instagram', 'btn btn-outline', 'instagram'),
             btn(s.youtube_url, 'YouTube', 'btn btn-outline', 'youtube'),
             btn(s.facebook_url, 'Facebook', 'btn btn-outline', 'facebook'))),

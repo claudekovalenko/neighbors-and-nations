@@ -16,6 +16,7 @@ insert into public.nn_settings (key, value) values
   ('youtube_url',              'https://www.youtube.com/@NeighborsAndNations'),
   ('instagram_url',            'https://www.instagram.com/neighbors_and_nations/'),
   ('facebook_url',             'https://www.facebook.com/neighborsandnationschristianchurch/'),
+  ('directory_url',            'https://members.instantchurchdirectory.com/'),
   ('text_to_give_number',      '84321')
 on conflict (key) do update set value = excluded.value, updated_at = now();
 
