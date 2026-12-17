@@ -202,17 +202,61 @@ Conoce cómo Neighbors & Nations participa en la obra del Reino entre las nacion
 
 ---
 
-### Misioneros que apoyamos
-
-Tenemos familia de la iglesia esparcida por todo el mundo sirviendo como misioneros. Es un honor haberlos enviado y seguir apoyándolos.
-
----
-
 ### Oportunidades misioneras
 
 Ya sea a corto o largo plazo, nos encanta enviar personas a llevar las Buenas Nuevas hasta los confines de la tierra.
 
 **Etiopía** — Tenemos una rica historia de trabajo con socios de largo plazo en Etiopía para predicar el Evangelio y levantar la Iglesia.
+
+---
+
+**Misioneros que apoyamos.** Tenemos familia de la iglesia esparcida por todo el mundo sirviendo como misioneros. Es un honor haberlos enviado y seguir apoyándolos.
+
+---
+
+### Allen y Lindsay Hamlin — Inglaterra
+
+Allen y Lindsay sirven con Pioneers, una agencia misionera internacional e interdenominacional enfocada en plantar iglesias entre los no alcanzados. Brindan capacitación y desarrollo personal, profesional y organizacional a equipos misioneros en toda Europa. Lindsay se dedica al coaching cristiano y coordina el equipo de recursos; Allen se enfoca en la formación de líderes, los recursos y la mentoría de nuevos líderes ministeriales, y está terminando un doctorado en Trinity College Bristol.
+
+---
+
+### Marla Campbell — Europa
+
+Marla es misionera de tiempo completo con Assemblies of God World Missions, sirviendo junto a la Iglesia en Europa. Ministra a víctimas de la trata de personas, comparte el Evangelio con los perdidos y cuida a misioneros en toda Europa por medio de oración, ánimo, capacitación y retiros espirituales.
+
+---
+
+### David y Yohana Hyhum — Papúa Nueva Guinea
+
+David y Yohana están traduciendo la Palabra de Dios al idioma numanggang. Vivieron entre el pueblo para aprender su idioma y su cultura, crearon un alfabeto, describieron la gramática y están traduciendo las Escrituras con sus palabras y con sus vidas.
+
+---
+
+### Jacob y Tara O'Brien — República Democrática del Congo
+
+Jacob y Tara son una familia de piloto y mecánico misioneros que sirve con Mission Aviation Fellowship. MAF usa avionetas para llegar a personas aisladas en el Congo y transformar sus vidas con el amor de Jesús.
+
+---
+
+### Dave y Steph — Europa
+
+Después de muchos años de trabajo misionero en primera línea, Dave y Steph formaron un equipo que cuida a misioneros alrededor del mundo: oración, consejería pastoral y ánimo. El equipo está en Europa para estar cerca de quienes sirven en todo el mundo.
+
+---
+
+**Socios nacionales.** Servimos junto a hermanos y hermanas nacionales increíbles, formando relaciones que sirven a la Iglesia local a nivel internacional.
+
+---
+
+### Luis y Lorena Escutia — Ciudad de México, México
+
+Luis es nuestro socio nacional en la Ciudad de México, haciendo el trabajo de base de hacer discípulos y plantar iglesias. Junto con su esposa Lorena, discipula a familias enteras, y anima y capacita a otros pastores y líderes locales. Su meta es alcanzar todo México y más allá.
+
+---
+
+### Samuel y Nehemiah Olto — Etiopía
+
+El pastor Samuel y su familia tienen un corazón por alcanzar toda Etiopía. Samuel pastorea y capacita a creyentes locales en hacer discípulos y plantar iglesias, con la meta de enviar etíopes por todo el Cuerno de África y hasta los confines de la tierra.
 `.trim(),
   },
 
