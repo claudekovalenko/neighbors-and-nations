@@ -2,6 +2,8 @@ import { sb, h, fail, loadSettings } from './lib.js';
 import { renderPublic, publicNav } from './public.js';
 import { renderStaff } from './staff.js';
 import { icon } from './icons.js';
+import { watch, setLang, isSpanish } from './i18n.js';
+import { SETTINGS_ES } from './content-es.js';
 
 const state = { settings: {}, session: null, staff: null, navPages: [] };
 
@@ -17,6 +19,19 @@ async function refreshAuth() {
 }
 
 const closeNav = () => document.body.classList.remove('nav-open');
+
+// Settings in the visitor's language: Spanish replaces the tagline, vision and times.
+const settings = () => (isSpanish() ? { ...state.settings, ...SETTINGS_ES } : state.settings);
+
+// Shown in the other language, so a Spanish speaker can find it on the English site.
+function langToggle(compact) {
+  const es = isSpanish();
+  return h('button', {
+    type: 'button', class: compact ? 'lang-toggle lang-compact' : 'lang-toggle', 'data-no-translate': '', lang: es ? 'en' : 'es',
+    'aria-label': es ? 'Switch to English' : 'Ver en español',
+    onclick: () => { setLang(es ? 'en' : 'es'); closeNav(); route(); },
+  }, icon('globe'), compact ? (es ? 'EN' : 'ES') : (es ? 'English' : 'Español'));
+}
 
 function brand() {
   return h('a', { href: '#/', class: 'brand', 'aria-label': 'Neighbors & Nations home', onclick: closeNav },
@@ -54,13 +69,15 @@ function header() {
       h('nav', { class: 'site-nav', 'aria-label': 'Main' },
         h('ul', { class: 'nav-list' }, items),
         h('div', { class: 'nav-actions' },
+          langToggle(),
           h('a', { href: '#/staff', class: 'staff-link', onclick: closeNav }, icon('lock'), state.staff ? 'Staff portal' : 'Staff'),
           h('a', { href: '#/give', class: 'btn btn-sm', onclick: closeNav }, 'Give'))),
+      langToggle(true),
       toggle));
 }
 
 function footer() {
-  const s = state.settings;
+  const s = settings();
   const social = [
     [s.instagram_url, 'instagram', 'Instagram'],
     [s.youtube_url, 'youtube', 'YouTube'],
@@ -141,14 +158,14 @@ async function route() {
     if (parts[0] === 'staff') {
       await renderStaff(main, parts.slice(1), { ...state, refresh: boot });
     } else {
-      await renderPublic(main, parts, state);
+      await renderPublic(main, parts, { ...state, settings: settings() });
     }
   } catch (err) {
     fail(err);
     main.append(h('div', { class: 'wrap page' }, h('p', { class: 'muted' }, 'Something went wrong loading this page.')));
   }
   const title = main.querySelector('h1')?.textContent;
-  const church = state.settings.church_name || 'Neighbors & Nations Christian Church';
+  const church = settings().church_name || 'Neighbors & Nations Christian Church';
   document.title = parts.length && title ? `${title} · ${church}` : church;
   syncHeader();
   revealOnScroll(main);
@@ -185,5 +202,6 @@ sb.auth.onAuthStateChange((event, session) => {
     pending = setTimeout(boot, 0);
   }
 });
+watch(document.getElementById('app'));
 window.addEventListener('hashchange', () => { if (isRouteHash(location.hash)) route(); });
 window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeNav(); });

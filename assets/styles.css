@@ -191,12 +191,22 @@ em { font-style: italic; }
   font-size: .9rem; font-weight: 500; color: var(--muted);
 }
 .staff-link:hover { color: var(--ink); background: rgba(20,35,45,.06); }
+.lang-toggle {
+  display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px;
+  font: inherit; font-size: .9rem; font-weight: 600; color: var(--ink-2);
+  background: none; border: 1px solid rgba(20,35,45,.18); cursor: pointer;
+}
+.lang-toggle .icon { width: 16px; height: 16px; }
+.lang-toggle:hover { color: var(--ink); background: rgba(20,35,45,.06); }
+.lang-compact { display: none; }
 
 /* over-hero: light text until scrolled */
 .over-hero:not(.scrolled) .brand, .over-hero:not(.scrolled) .nav-link, .over-hero:not(.scrolled) .staff-link, .over-hero:not(.scrolled) .nav-toggle { color: #fff; }
 .over-hero:not(.scrolled) .brand-name em { color: #f2b48d; }
 .over-hero:not(.scrolled) .brand-mark { background: rgba(255,255,255,.14); box-shadow: inset 0 0 0 1px rgba(255,255,255,.35); backdrop-filter: blur(6px); }
 .over-hero:not(.scrolled) .nav-link:hover, .over-hero:not(.scrolled) .nav-link.active, .over-hero:not(.scrolled) .staff-link:hover { background: rgba(255,255,255,.14); color: #fff; }
+.over-hero:not(.scrolled) .lang-toggle { color: #fff; border-color: rgba(255,255,255,.45); }
+.over-hero:not(.scrolled) .lang-toggle:hover { background: rgba(255,255,255,.14); }
 
 .nav-toggle {
   display: none; margin-left: auto; width: 46px; height: 46px; border-radius: 50%;
@@ -249,8 +259,15 @@ em { font-style: italic; }
   .nav-actions { margin: 0; justify-content: space-between; }
   .nav-actions .btn { flex: 1; min-height: 52px; font-size: 1rem; }
   .site-nav .staff-link, .over-hero:not(.scrolled) .site-nav .staff-link { color: var(--muted); }
+  .site-nav .lang-toggle { display: none; }
+  .lang-compact { display: inline-flex; margin-left: auto; min-height: 40px; padding: 6px 10px; position: relative; z-index: 2; }
+  .lang-compact + .nav-toggle { margin-left: 4px; }
+  body.nav-open .site-header .lang-compact { color: var(--ink-2) !important; border-color: rgba(20,35,45,.18) !important; }
 }
 @media (max-width: 420px) {
+  .lang-compact { padding: 6px 9px; gap: 4px; }
+  .lang-compact .icon { display: none; }
+  .lang-compact + .nav-toggle { width: 40px; margin-right: -6px; }
   .brand-name { font-size: 1.08rem; }
   .brand-mark { width: 40px; height: 40px; font-size: .95rem; }
 }

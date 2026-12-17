@@ -1,5 +1,7 @@
 import { sb, h, md, toast, fail, fmtDate, fmtTime, isoDate } from './lib.js';
 import { PAGES } from './content.js';
+import { PAGES_ES } from './content-es.js';
+import { isSpanish } from './i18n.js';
 import { icon } from './icons.js';
 
 const IMG = (id) => `assets/images/${id}.jpg`;
@@ -18,7 +20,7 @@ const CORE_NAV = [
     ['#/house-churches', 'House churches', 'Monday–Friday across the region'],
   ] },
   { label: 'Ministries', items: [
-    ['#/ministries', 'Ministries', 'Kids, youth and more'],
+    ['#/ministries', 'Ministries', 'Kids, AWANA, youth and more'],
     ['#/outreach', 'Outreach', 'Local partners and global missions'],
   ] },
   ['#/events', 'Events'],
@@ -61,6 +63,8 @@ const CARD_IMAGES = [
 // ── Data ──
 
 async function getPage(slug) {
+  // The Spanish text lives in content-es.js (the database holds English only).
+  if (isSpanish() && PAGES_ES[slug]) return { slug, title: PAGES_ES[slug].title, body: PAGES_ES[slug].body };
   try {
     const { data, error } = await sb.from('nn_pages').select('*').eq('slug', slug).maybeSingle();
     if (!error && data) return data;
@@ -214,7 +218,7 @@ function notFound(main) {
 
 function taglineHeading(tagline) {
   const t = tagline || 'Loving our neighbors and the nations';
-  const i = t.lastIndexOf(' and ');
+  const i = Math.max(t.lastIndexOf(' and '), t.lastIndexOf(' y '));
   return i > 0 ? [t.slice(0, i), h('br'), h('em', {}, t.slice(i + 1))] : t;
 }
 
@@ -558,11 +562,11 @@ async function renderContact(main, { settings: s }) {
     h('div', { class: 'wrap page-body' },
       h('div', { class: 'contact-grid' },
         h('div', { class: 'contact-tiles reveal' },
-          h('p', { class: 'lead-text' }, 'We’d love to hear from you! Reach out, stop by the office Monday–Thursday, or join us on a Sunday.'),
+          h('p', { class: 'lead-text' }, 'We’d love to hear from you! Reach out, stop by the office Monday–Wednesday, or join us on a Sunday.'),
           s.address ? tile('pin', 'Visit', s.address, mapsUrl(s.address), ext) : null,
           s.phone ? tile('phone', 'Call', s.phone, telUrl(s.phone)) : null,
           s.contact_email ? tile('mail', 'Email', s.contact_email, `mailto:${s.contact_email}`) : null,
-          tile('clock', 'Office hours', 'Monday–Thursday'),
+          tile('clock', 'Office hours', 'Monday–Wednesday'),
           h('div', { class: 'actions' },
             btn(s.church_center_url, 'Church Center', 'btn'),
             btn(s.instagram_url, 'Instagram', 'btn btn-outline', 'instagram'),

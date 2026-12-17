@@ -5,12 +5,13 @@
 export const SETTINGS = {
   church_name:         'Neighbors & Nations Christian Church',
   tagline:             'Loving our neighbors and the nations',
-  vision:              'Unleashing the priesthood to make disciples who make disciples and plant churches that plant churches — to our neighbors and to the nations.',
+  vision:              'Advancing God’s kingdom by equipping and empowering disciples of Jesus to our neighbors and the nations.',
   address:             '6575 Crescent Ave., Buena Park, CA 90620',
   service_times:       'Sundays at 9:30 AM',
-  kids_blurb:          'n2 Kids classes available every Sunday',
+  kids_blurb:          'n2 Kids classes every Sunday; AWANA on Wednesdays',
   youtube_url:         'https://www.youtube.com/@NeighborsAndNations',
-  instagram_url:       'https://www.instagram.com/neighborsandnations',
+  instagram_url:       'https://www.instagram.com/neighbors_and_nations/',
+  facebook_url:        'https://www.facebook.com/neighborsandnationschristianchurch/',
   text_to_give_number: '84321',
   phone:               '562.429.4340',
   contact_email:       'contact@neighborsandnations.org',
@@ -178,6 +179,16 @@ n2 Kids classes are available every Sunday morning.
 
 ---
 
+### AWANA — Approved Workmen Are Not Ashamed
+
+**Wednesdays, 6:00–7:45 PM** at Neighbors & Nations, for kids 4 years old through 5th grade.
+
+AWANA provides Bible-based evangelism and discipleship for kids. It seeks to serve families in our church and community to know, love, and serve Jesus all the days of their lives.
+
+[Register for AWANA](https://neighborsandnations.churchcenter.com/registrations/signups/3723619)
+
+---
+
 ### Start a Ministry
 
 Feel led to start something? [Contact us](#/contact) and our leadership team will get in touch with you.
@@ -236,7 +247,7 @@ Text your giving amount to **84321**. A confirmation text is sent before every g
 
 ### On Campus
 
-Giving boxes are in the lobby. Envelopes are provided for cash or check. You can also mail a check to 6575 Crescent Ave., Buena Park, CA 90620, or drop it off Monday–Thursday.
+Giving boxes are in the lobby. Envelopes are provided for cash or check. You can also mail a check to 6575 Crescent Ave., Buena Park, CA 90620, or drop it off at the office Monday–Wednesday.
 `.trim(),
   },
 
@@ -260,7 +271,7 @@ We'd love to hear from you!
 
 **Email:** [contact@neighborsandnations.org](mailto:contact@neighborsandnations.org)
 
-Office hours: Monday–Thursday
+Office hours: Monday–Wednesday
 `.trim(),
   },
 

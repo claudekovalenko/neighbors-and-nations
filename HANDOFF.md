@@ -51,3 +51,8 @@ YouTube channel: https://m.youtube.com/@NeighborsAndNations
   Headshots (`assets/images/staff-*.jpg`, 800×1000) are the uncropped originals from the old Wix church-leadership page, matched to names there.
   Keep the same line format (`**Name** · City · Time` then `Contact …`) or they fall back to the generic layout.
 - Images were re-encoded as progressive JPEGs (≤1400px, hero 1920px): 21 MB → 3.5 MB.
+
+## English / Español
+- The header has an English / Español switch (on phones, the small EN/ES button next to the menu). The choice is remembered on that device.
+- Spanish page text is in `js/content-es.js` (same shape as `content.js`). Buttons, menus and labels built in code are translated in `js/i18n.js` (`UI` for exact text, `PATTERNS` for text with numbers). When you change English wording in code, add the Spanish line there too.
+- The staff area stays in English. Spanish text was written by Claude: have a native speaker (for example Pastor Jorge, Vecinos y Naciones) read it over.

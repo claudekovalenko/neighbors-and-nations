@@ -9,12 +9,13 @@
 insert into public.nn_settings (key, value) values
   ('church_name',              'Neighbors & Nations Christian Church'),
   ('tagline',                  'Loving our neighbors and the nations'),
-  ('vision',                   'Unleashing the priesthood to make disciples who make disciples and plant churches that plant churches — to our neighbors and to the nations.'),
+  ('vision',                   'Advancing God’s kingdom by equipping and empowering disciples of Jesus to our neighbors and the nations.'),
   ('address',                  '6575 Crescent Ave., Buena Park, CA 90620'),
   ('service_times',            'Sundays at 9:30 AM'),
   ('kids_blurb',               'n2 Kids classes available every Sunday; Awana on Wednesdays'),
   ('youtube_url',              'https://www.youtube.com/@NeighborsAndNations'),
-  ('instagram_url',            'https://www.instagram.com/neighborsandnations'),
+  ('instagram_url',            'https://www.instagram.com/neighbors_and_nations/'),
+  ('facebook_url',             'https://www.facebook.com/neighborsandnationschristianchurch/'),
   ('text_to_give_number',      '84321')
 on conflict (key) do update set value = excluded.value, updated_at = now();
 
@@ -176,6 +177,16 @@ n2 Kids is our Children's Ministry. There are a number of different opportunitie
 
 ---
 
+### AWANA — Approved Workmen Are Not Ashamed
+
+**Wednesdays, 6:00–7:45 PM** at Neighbors & Nations, for kids 4 years old through 5th grade.
+
+AWANA provides Bible-based evangelism and discipleship for kids. It seeks to serve families in our church and community to know, love, and serve Jesus all the days of their lives.
+
+[Register for AWANA](https://neighborsandnations.churchcenter.com/registrations/signups/3723619)
+
+---
+
 ### Start a Ministry
 
 We realize Neighbors & Nations may not have a specific ministry you're looking for. We want to come alongside and support what God puts on your heart. If you feel led to start a ministry, [contact us](#/contact) and our leadership team will get in touch with you.
@@ -272,7 +283,7 @@ Text your giving amount to **84321**. First-time donors will be prompted to ente
 
 ### On Campus
 
-Giving boxes are available in the lobby during services. Envelopes are provided for cash or check. You may also drop off a donation at the church (Monday–Thursday) or mail a check to 6575 Crescent Ave., Buena Park, CA 90620.
+Giving boxes are available in the lobby during services. Envelopes are provided for cash or check. You may also drop off a donation at the church office (Monday–Wednesday) or mail a check to 6575 Crescent Ave., Buena Park, CA 90620.
 $$,
   true, true, 60
 ) on conflict (slug) do update
@@ -300,7 +311,7 @@ We'd love to hear from you! Reach out using the information below.
 
 **Address:** 6575 Crescent Ave., Buena Park, CA 90620
 
-Office hours: Monday–Thursday
+Office hours: Monday–Wednesday
 $$,
   true, true, 70
 ) on conflict (slug) do update
