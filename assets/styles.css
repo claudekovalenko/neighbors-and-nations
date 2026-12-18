@@ -771,3 +771,9 @@ body.in-staff .site-main { padding-bottom: 80px; }
   .page-hero h1, .page-hero .hero-sub { color: var(--ink); }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Missionary and partner photos on Outreach: one consistent size, faces kept in frame. */
+img[src*="images/missionary-"], img[src*="images/partner-"] {
+  display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 30%;
+  box-shadow: var(--shadow-md); margin: 4px 0 8px;
+}

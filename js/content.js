@@ -230,11 +230,15 @@ Whether short term or long term, we love sending people out to take the Good New
 
 ### Allen & Lindsay Hamlin — England
 
+![Allen & Lindsay Hamlin](assets/images/missionary-hamlin.jpg)
+
 Allen and Lindsay serve with Pioneers, an international, nondenominational missionary sending agency focused on church planting among the unreached. They provide training and personal, professional and organizational development to missionary teams across Europe. Lindsay focuses on Christian coaching and leads the wider resource team; Allen focuses on leadership training, resourcing and mentoring new ministry leaders, and is completing a PhD at Trinity College Bristol.
 
 ---
 
 ### Marla Campbell — Europe
+
+![Marla Campbell](assets/images/missionary-campbell.jpg)
 
 Marla is a full-time missionary with Assemblies of God World Missions, serving alongside the Church in Europe. She ministers to victims of human trafficking, shares the Gospel with the lost, and cares for missionaries across Europe through prayer, encouragement, training and spiritual retreats.
 
@@ -242,17 +246,23 @@ Marla is a full-time missionary with Assemblies of God World Missions, serving a
 
 ### David & Yohana Hyhum — Papua New Guinea
 
+![David & Yohana Hyhum](assets/images/missionary-hyhum.jpg)
+
 David and Yohana are translating the Word of God into the Numanggang language. They lived among the people to learn their language and culture, created an alphabet, described the grammar, and are translating the Scriptures by their words and their lives.
 
 ---
 
 ### Jacob & Tara O'Brien — Democratic Republic of Congo
 
+![Jacob & Tara O'Brien](assets/images/missionary-obrien.jpg)
+
 Jacob and Tara are a missionary pilot and mechanic family serving with Mission Aviation Fellowship. MAF uses small airplanes to reach isolated people in Congo and change their lives with the love of Jesus.
 
 ---
 
 ### Dave & Steph — Europe
+
+![Dave & Steph](assets/images/missionary-dave-steph.jpg)
 
 After many years of frontline missions work, Dave and Steph started a team that cares for missionaries around the world: prayer, pastoral counseling and encouragement. The team is based in Europe so they can be close to those they serve around the globe.
 
@@ -264,11 +274,15 @@ After many years of frontline missions work, Dave and Steph started a team that 
 
 ### Luis & Lorena Escutia — Mexico City, Mexico
 
+![Luis & Lorena Escutia](assets/images/partner-escutia.jpg)
+
 Luis is our national partner in Mexico City, doing the groundwork of making disciples and planting churches. With his wife Lorena, he disciples entire families, and he encourages and trains other local pastors and church leaders. His aim is to reach all of Mexico and beyond.
 
 ---
 
 ### Samuel & Nehemiah Olto — Ethiopia
+
+![Samuel & Nehemiah Olto](assets/images/partner-olto.jpg)
 
 Pastor Samuel and his family have a heart for reaching all of Ethiopia. Samuel shepherds and trains local believers in disciple-making and church planting, with the aim of sending Ethiopians throughout the Horn of Africa and to the ends of the earth.
 `.trim(),
