@@ -104,6 +104,8 @@ function footer() {
           s.contact_email ? h('p', {}, h('a', { href: `mailto:${s.contact_email}` }, s.contact_email)) : null),
         col('Explore', [['#/about', 'About us'], ['#/beliefs', 'Beliefs'], ['#/leadership', 'Leadership'], ['#/sundays', 'Sundays'], ['#/house-churches', 'House churches']]),
         col('Connect', [['#/ministries', 'Ministries'], ['#/outreach', 'Outreach'], ['#/events', 'Events'], ['#/prayer', 'Prayer'], ['#/give', 'Give'], [s.directory_url, 'Church directory']])),
+      h('p', { class: 'footer-signoff', 'aria-hidden': 'true', 'data-no-translate': '' },
+        isSpanish() ? ['a nuestros vecinos ', h('em', {}, 'y a las naciones.')] : ['to our neighbors ', h('em', {}, '& the nations.')]),
       h('div', { class: 'footer-bottom' },
         h('span', {}, `© ${new Date().getFullYear()} ${s.church_name || 'Neighbors & Nations Christian Church'}`),
         h('a', { href: '#/staff' }, 'Staff sign in'))));

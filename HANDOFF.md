@@ -50,6 +50,7 @@ YouTube channel: https://m.youtube.com/@NeighborsAndNations
   Leadership staff table columns are found by header: `Photo` (markdown image, optional; initials if blank), `Name`, `Role`.
   Headshots (`assets/images/staff-*.jpg`, 800×1000) are the uncropped originals from the old Wix church-leadership page, matched to names there.
   Keep the same line format (`**Name** · City · Time` then `Contact …`) or they fall back to the generic layout.
+- Home page extras in `js/public.js`: the Great Commission verse band with a drifting photo ribbon (`COMMISSION`, `RIBBON`), and the round N&N badge on the collage (`stamp()`). The footer sign-off line is in `footer()` in `js/app.js`. All of these have their own Spanish text and are marked `data-no-translate`. Motion stops for visitors who ask for reduced motion.
 - Images were re-encoded as progressive JPEGs (≤1400px, hero 1920px): 21 MB → 3.5 MB.
 
 ## English / Español

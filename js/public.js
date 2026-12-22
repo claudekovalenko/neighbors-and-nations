@@ -253,9 +253,12 @@ async function renderHome(main, { settings: s }) {
         stat('Mon–Fri', 'Gatherings all week')),
       h('div', { class: 'actions' }, btn('#/about', 'Our story', 'btn btn-outline'), btn('#/beliefs', 'What we believe', 'btn-text', null))),
     h('div', { class: 'collage reveal' },
+      stamp(),
       h('img', { src: IMG('ce77ee7612c147b388f6587eff1f3f8a'), alt: 'The congregation gathered for Sunday worship', loading: 'lazy' }),
       h('img', { src: IMG('a766e52fe54d4c0b8735680aaaf0688f'), alt: 'People chatting at the coffee bar', loading: 'lazy' }),
       h('img', { src: IMG('c880544c3764409a9b946e6f3fff9e68'), alt: 'A child playing in the n2 Kids room', loading: 'lazy' })));
+
+  const commission = commissionBand();
 
   const gather = h('section', { class: 'section tint' },
     h('div', { class: 'wrap' },
@@ -293,7 +296,39 @@ async function renderHome(main, { settings: s }) {
     ctaCard('gift', 'Give', 'Partner in the mission', s.text_to_give_number
       ? `Give online, on campus, or text any amount to ${s.text_to_give_number}.` : 'Give online or on campus.', '#/give', 'Ways to give', 'accent'));
 
-  main.append(...[hero, visit, who, gather, mission, coming, messages, ctas].filter(Boolean));
+  main.append(...[hero, visit, who, commission, gather, mission, coming, messages, ctas].filter(Boolean));
+}
+
+// Matthew 28:19 is the verse the church was founded on, set large with a
+// drifting ribbon of photos from church life underneath.
+const COMMISSION = {
+  en: { eyebrow: 'The Great Commission', before: 'Go therefore and make disciples of ', mark: 'all nations', after: ', baptizing them in the name of the Father and of the Son and of the Holy Spirit.', cite: 'Matthew 28:19 (ESV)' },
+  es: { eyebrow: 'La Gran Comisión', before: 'Por tanto, id, y haced discípulos a ', mark: 'todas las naciones', after: ', bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo.', cite: 'Mateo 28:19 (RVR1960)' },
+};
+const RIBBON = ['58a9a6083c444dd8a36c827699d9d28c', 'a766e52fe54d4c0b8735680aaaf0688f', 'c880544c3764409a9b946e6f3fff9e68',
+  'ce9c94307eb540da82bec521038a1383', '132cc16c6cfb4bfcaf95fb9fa4f5237f', 'be0a12f85aa24a3087100d1b353c8eb5',
+  '15b769b6bb17401b937f727d501a5693', 'feea9dd33b954231bf14fcfa66775393', '9191daca75cb4cb78416b9d0ab17ebef', '905d46607f9e43a28be01a4816a59bbd'];
+
+function commissionBand() {
+  const t = COMMISSION[isSpanish() ? 'es' : 'en'];
+  const strip = () => RIBBON.map((id, i) => h('img', { src: IMG(id), alt: '', loading: 'lazy', class: i % 2 ? 'tilt-r' : 'tilt-l' }));
+  return h('section', { class: 'commission', 'data-no-translate': '' },
+    h('div', { class: 'wrap commission-inner reveal' },
+      h('p', { class: 'eyebrow' }, t.eyebrow),
+      h('blockquote', {},
+        h('p', {}, t.before, h('mark', {}, t.mark), t.after),
+        h('cite', {}, t.cite))),
+    h('div', { class: 'ribbon', 'aria-hidden': 'true' },
+      h('div', { class: 'ribbon-track' }, strip(), strip())));
+}
+
+// Round badge on the photo collage; the words go round a circle.
+function stamp() {
+  const wrap = h('div', { class: 'stamp', 'aria-hidden': 'true', 'data-no-translate': '' });
+  wrap.innerHTML = `<svg viewBox="0 0 120 120"><defs><path id="stamp-ring" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+    <text><textPath href="#stamp-ring" textLength="285">NEIGHBORS ✦ NATIONS ✦ BUENA PARK ✦ 2021 ✦</textPath></text></svg>
+    <span class="stamp-core">N<em>&amp;</em>N</span>`;
+  return wrap;
 }
 
 function visitItem(ic, label, value, link) {
